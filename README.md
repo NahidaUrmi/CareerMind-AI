@@ -139,3 +139,28 @@ To use the frontend, open `frontend/index.html` with VS Code Live Server.
 Computer Science | AI & Machine Learning Enthusiast
 
 GitHub: [@NahidaUrmi](https://github.com/NahidaUrmi)
+
+---
+
+## Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Manual Skill Input
+![Manual Input](screenshots/manual-input.png)
+
+### Career Recommendations
+![Manual Result](screenshots/manual-result.png)
+
+### Resume Upload
+![Resume Upload](screenshots/resume-upload.png)
+
+### Resume Analysis Result
+![Resume Result](screenshots/resume-result.png)
+
+### Analysis History
+![Analysis History](screenshots/analysis-history.png)
+
+### API Documentation
+![API Docs](screenshots/api-docs.png)

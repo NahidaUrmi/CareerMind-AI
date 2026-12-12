@@ -1,0 +1,58 @@
+
+[
+  {
+    "role": "PHP Developer",
+    "description": "Develop dynamic websites and web applications using PHP and databases.",
+    "skills": ["php", "mysql", "html", "css", "javascript", "sql", "git", "rest api"]
+  },
+  {
+    "role": "Python Developer",
+    "description": "Build applications, automation scripts, and backend systems using Python.",
+    "skills": ["python", "django", "flask", "fastapi", "sql", "git", "rest api", "api development"]
+  },
+  {
+    "role": "Resume and CV Writer",
+    "description": "Create professional resumes, CVs, and career documents for job seekers.",
+    "skills": ["cv writing", "resume writing", "content writing", "english writing", "typing", "communication"]
+  },
+  {
+    "role": "Data Entry Operator",
+    "description": "Enter, organize, and manage digital information accurately.",
+    "skills": ["typing", "data entry", "ms excel", "microsoft word", "computer skills", "attention to detail"]
+  },
+  {
+    "role": "Administrative Assistant",
+    "description": "Handle documentation, office tasks, data management, and communication.",
+    "skills": ["typing", "microsoft word", "ms excel", "communication", "documentation", "time management"]
+  },
+  {
+    "role": "Data Analyst",
+    "description": "Analyze data and create reports to support business decisions.",
+    "skills": ["python", "sql", "excel", "pandas", "numpy", "power bi", "data visualization", "statistics"]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "description": "Build and deploy machine learning models.",
+    "skills": ["python", "machine learning", "scikit-learn", "numpy", "pandas", "tensorflow", "deep learning", "sql"]
+  },
+  {
+    "role": "Data Scientist",
+    "description": "Use statistics and machine learning to extract insights from data.",
+    "skills": ["python", "statistics", "machine learning", "sql", "pandas", "numpy", "data visualization", "deep learning"]
+  },
+  {
+    "role": "Frontend Developer",
+    "description": "Build user interfaces for websites and web applications.",
+    "skills": ["html", "css", "javascript", "react", "responsive design", "git", "bootstrap"]
+  },
+  {
+    "role": "Backend Developer",
+    "description": "Develop server-side applications, APIs, and databases.",
+    "skills": ["python", "php", "fastapi", "django", "sql", "mysql", "postgresql", "rest api", "git"]
+  },
+  {
+    "role": "SQA Engineer",
+    "description": "Test software and identify bugs to ensure software quality.",
+    "skills": ["manual testing", "automation testing", "selenium", "python", "api testing", "sql", "postman", "test cases"]
+  }
+]

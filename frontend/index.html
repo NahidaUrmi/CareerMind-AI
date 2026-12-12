@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerMind AI | Career Guidance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CareerMind AI</h1>
+        <p>Your AI-Powered Career Guidance Assistant</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Discover Your Career Path</h2>
+            <p>Analyze your skills, find suitable careers, and identify skill gaps.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Enter Your Skills</h2>
+            <p>Enter your skills separated by commas.</p>
+
+            <textarea id="skills" placeholder="Example: Python, SQL, Machine Learning, Pandas"></textarea>
+            <button type="button" onclick="recommendCareers()">
+                Get Career Recommendations
+            </button>
+            <button type="button" onclick="analyzeResume()">Analyze Resume</button>
+            <button type="button" onclick="loadHistory()">View Previous Analyses</button>
+        <section class="panel">
+            <h2>Upload Your Resume</h2>
+            <p>Upload your resume in PDF format.</p>
+
+            <input type="file" id="resume" accept=".pdf">
+            <button onclick="analyzeResume()">Analyze Resume</button>
+        </section>
+
+        <section class="panel" id="results">
+            <h2>Career Recommendations</h2>
+            <div id="output">Your results will appear here.</div>
+        </section>
+        <section class="panel">
+            <h2>Analysis History</h2>
+            <button onclick="loadHistory()">View Previous Analyses</button>
+            <div id="history-output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CareerMind AI | AI-Based Career Recommendation System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

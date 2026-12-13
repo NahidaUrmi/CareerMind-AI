@@ -1,5 +1,4 @@
-
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://careermind-ai-saal.onrender.com";
 
 function displayResults(data, resumeInfo = null) {
     const output = document.getElementById("output");

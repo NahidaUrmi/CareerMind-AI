@@ -5,6 +5,13 @@ CareerMind AI is an AI-powered career guidance web application designed to help 
 
 The system analyzes user-provided skills or uploaded PDF resumes and recommends relevant career roles by comparing their skills with predefined career requirements.
 
+## Live Deployment
+
+- **Frontend (Vercel):** https://careermind-ai-frontend.vercel.app/
+- **Backend (Render):** https://careermind-ai-saal.onrender.com
+- **API Documentation (Swagger):** https://careermind-ai-saal.onrender.com/docs
+- **Health Check:** https://careermind-ai-saal.onrender.com/health
+
 ## Features
 
 - **Skill-Based Career Recommendation:** Recommends suitable career roles based on manually entered skills.
@@ -24,6 +31,8 @@ The system analyzes user-provided skills or uploaded PDF resumes and recommends 
 | PDF Processing | PyMuPDF |
 | Database | SQLite |
 | API Documentation | Swagger UI |
+| Version Control | Git, GitHub |
+| Deployment | Vercel, Render |
 
 ## Project Structure
 
@@ -101,7 +110,7 @@ uvicorn app.routes.main:app --app-dir backend --reload --reload-dir backend
 - API: http://127.0.0.1:8000
 - API Documentation: http://127.0.0.1:8000/docs
 
-To use the frontend, open `frontend/index.html` with VS Code Live Server.
+To use the frontend locally, open `frontend/index.html` with VS Code Live Server.
 
 ## Available API Endpoints
 
@@ -130,7 +139,7 @@ To use the frontend, open `frontend/index.html` with VS Code Live Server.
 - Advanced NLP-based skill extraction.
 - Personalized learning and course recommendations.
 - Integration with real-world job opportunities.
-- Deployment as a publicly accessible web application.
+- User authentication and personalized career profiles.
 
 ## Author
 
